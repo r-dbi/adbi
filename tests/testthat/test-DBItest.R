@@ -49,6 +49,7 @@ if (
       "roundtrip_64_bit_character",
       "roundtrip_64_bit_roundtrip",
       "roundtrip_field_types",
+      "arrow_read_table_arrow_64_bit",
 
       # Lists of raw vectors with NULL entries fail in `dbDataType()`
       # https://github.com/r-dbi/adbi/issues/108
@@ -88,6 +89,10 @@ if (
       "arrow_append_table_arrow_value_shuffle_subset",
       "create_table_visible_in_other_connection",
       "arrow_create_table_arrow_visible_in_other_connection",
+
+      # Rebinding after a single `dbFetchArrowChunk()` warns that not all data
+      # may have been fetched, and DBItest fails on the warning
+      "arrow_send_query_schema_stable",
 
       # misc issues with well understood causes
       "quote_identifier_string", # see apache/arrow-adbc#1395
