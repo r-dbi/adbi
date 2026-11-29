@@ -49,6 +49,7 @@ if (
       "roundtrip_64_bit_character",
       "roundtrip_64_bit_roundtrip",
       "roundtrip_field_types",
+      "arrow_read_table_arrow_64_bit",
 
       # Lists of raw vectors with NULL entries fail in `dbDataType()`
       # https://github.com/r-dbi/adbi/issues/108

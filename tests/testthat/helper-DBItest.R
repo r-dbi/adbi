@@ -7,7 +7,7 @@ if (
     list(uri = tempfile("DBItest", fileext = ".sqlite")),
     tweaks = suppressWarnings(
       DBItest::tweaks(
-        dbitest_version = "1.8.3",
+        dbitest_version = "1.9.0",
         constructor_relax_args = TRUE,
         placeholder_pattern = c("?", "$1", "$name", ":name"),
         date_cast = function(x) paste0("'", x, "'"),
