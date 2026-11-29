@@ -90,10 +90,6 @@ if (
       "create_table_visible_in_other_connection",
       "arrow_create_table_arrow_visible_in_other_connection",
 
-      # Rebinding after a single `dbFetchArrowChunk()` warns that not all data
-      # may have been fetched, and DBItest fails on the warning
-      "arrow_send_query_schema_stable",
-
       # misc issues with well understood causes
       "quote_identifier_string", # see apache/arrow-adbc#1395
       "read_table_empty", # see apache/arrow-adbc#1400
